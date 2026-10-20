@@ -1,7 +1,7 @@
 # youtube-on-kodi-nix
 
 Notes and research for the NixOS packaging and the maintained fork of the
-Youtube-On-Kodi add-on. These pages live in the repository under `docs/wiki/` and are mirrored to the GitHub wiki. Source of truth for the code is the repository; these
+Youtube-On-Kodi add-on. These pages live only in the GitHub wiki; the repository holds no markdown. Source of truth for the code is the repository; these
 pages record *why* things are the way they are.
 
 | Page | Status |
@@ -15,6 +15,16 @@ pages record *why* things are the way they are.
 | [Media appliance](Media-appliance) | Built and verified in VMs; NUC hardware gates open |
 | [Rust appliance feasibility](Rust-appliance-feasibility) | Research: what exists, what is missing |
 | [Channel management and subscriptions](Channel-management-and-subscriptions) | Research / design |
+
+Pages moved out of the repository (the repository now holds no markdown):
+
+| Page | What it is |
+|------|------------|
+| [Repository README](Repository-README) | Former root `README.md`: install, usage, tests |
+| [Add-on README](Add-on-README) | Former `addon/README.md` |
+| [Add-on changelog](Add-on-changelog) | Former `addon/CHANGELOG.md` |
+| [Add-on contributing](Add-on-contributing) | Former `addon/CONTRIBUTING.md` |
+| [Appliance UI](Appliance-UI) | Former `appliance/ui/README.md` |
 
 Conventions used in these pages: **Verified** means reproduced here with
 Kodi 21.3 and the e2e harness. **Hypothesis** means reasoned from docs or

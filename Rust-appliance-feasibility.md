@@ -49,7 +49,7 @@ web-tech or mpv for the screen.
 - A fixed target removes most of what makes Kodi large: no skin engine, no
   add-on system, no PVR, no odd codecs, no multi-OS.
 - Kodi stays C++ at its core; Python is only its add-on runtime, which is the
-  crash surface we measured (docs/wiki/Home-rows).
+  crash surface we measured ([Home rows](Home-rows)).
 
 ## Recommended path
 
